@@ -1,0 +1,10 @@
+Executin de ./run.sh Nom de la personne grace au DNS  nom-répertoire  avec le port UDP
+ex : ./run.sh Alice stockage_Alice 9000
+     ./run.sh Alice stockage_Alice 9001
+Selection des options à exécuter 
+- envoie : nom DNS
+           chemin du répertoire
+    Ataovy tsara ny test zalah sur eh
+            
+
+
